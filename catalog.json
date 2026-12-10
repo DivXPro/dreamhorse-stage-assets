@@ -3,10 +3,138 @@
   "packs": [
     {
       "id": "dreamhorse-pose",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "name": "DreamHorse Pose",
       "kind": "pose",
       "categories": [
+        {
+          "id": "dynamic-celebration-4cfc8bab",
+          "name": "Dynamic celebration",
+          "asset": "dynamic-celebration-4cfc8bab.json.gz",
+          "sha256": "74e7cda9c5d7735598d0cbf45ab4b1ba784ce70360c87e2b4b48692d2055d84c",
+          "size": 16266,
+          "count": 10
+        },
+        {
+          "id": "dynamic-combat-53a90095",
+          "name": "Dynamic combat",
+          "asset": "dynamic-combat-53a90095.json.gz",
+          "sha256": "ea75e24fdf390582f04fb16e15b8987cdfea56820b8e7ec06139676f43f47620",
+          "size": 4693,
+          "count": 2
+        },
+        {
+          "id": "dynamic-couples-daf647f7",
+          "name": "Dynamic couples",
+          "asset": "dynamic-couples-daf647f7.json.gz",
+          "sha256": "14adc23e7daf1a318095d3a90ae2a9d37fe4cd334209cd2f9fe325f872eb819c",
+          "size": 4682,
+          "count": 2
+        },
+        {
+          "id": "dynamic-dancing-6c72ef19",
+          "name": "Dynamic dancing",
+          "asset": "dynamic-dancing-6c72ef19.json.gz",
+          "sha256": "53c12fad1989c2bd666a65cb37fa1ef161742d16b8dc5743b9bd1e74674c39d5",
+          "size": 4510,
+          "count": 2
+        },
+        {
+          "id": "dynamic-exercise-5e3564e0",
+          "name": "Dynamic exercise",
+          "asset": "dynamic-exercise-5e3564e0.json.gz",
+          "sha256": "a5355cb0cc3c00f049217bfa0943f973074c09916f78274f47c7ed9ddafd399d",
+          "size": 4699,
+          "count": 2
+        },
+        {
+          "id": "dynamic-falling-8ef32240",
+          "name": "Dynamic falling",
+          "asset": "dynamic-falling-8ef32240.json.gz",
+          "sha256": "6ad41a700dd49f4f81bcc34ffa9d8d1ed06887eea5c321d59b65be4fbaced4d0",
+          "size": 4482,
+          "count": 2
+        },
+        {
+          "id": "dynamic-horror-37e6ff10",
+          "name": "Dynamic horror",
+          "asset": "dynamic-horror-37e6ff10.json.gz",
+          "sha256": "bd4154be8acb3d4eec40df55f26fa22975db9415e1d5ec37a1d5471ee4fbf50b",
+          "size": 4614,
+          "count": 2
+        },
+        {
+          "id": "dynamic-pinups-c5d57cdf",
+          "name": "Dynamic pinups",
+          "asset": "dynamic-pinups-c5d57cdf.json.gz",
+          "sha256": "813f72d7c9891a3177a2dff3c727679d8efdb7376ea781c287252a959bffd318",
+          "size": 4560,
+          "count": 2
+        },
+        {
+          "id": "dynamic-pool-1458135a",
+          "name": "Dynamic pool",
+          "asset": "dynamic-pool-1458135a.json.gz",
+          "sha256": "de02e1ab77eeca93dfd4ba0a13294bda6a2faee713f71820828b8477ae20374b",
+          "size": 4584,
+          "count": 2
+        },
+        {
+          "id": "dynamic-sitting-50e418ec",
+          "name": "Dynamic sitting",
+          "asset": "dynamic-sitting-50e418ec.json.gz",
+          "sha256": "6172e61e7799588c6002c178ae8a0427c1b0451c4a7118a8f07cf6ce6c6b2e26",
+          "size": 10598,
+          "count": 6
+        },
+        {
+          "id": "dynamic-socializing-a56856ab",
+          "name": "Dynamic socializing",
+          "asset": "dynamic-socializing-a56856ab.json.gz",
+          "sha256": "43b0c5939c486b1edc89c9a0cd672324de85865603c0cffe45f635a31f2635bf",
+          "size": 6289,
+          "count": 3
+        },
+        {
+          "id": "dynamic-sporting-d9c38f14",
+          "name": "Dynamic sporting",
+          "asset": "dynamic-sporting-d9c38f14.json.gz",
+          "sha256": "590a6d55b5daa090554708afeee21df0142f4c16a379078df56365f51e64f62d",
+          "size": 7430,
+          "count": 4
+        },
+        {
+          "id": "dynamic-standing-78949c03",
+          "name": "Dynamic standing",
+          "asset": "dynamic-standing-78949c03.json.gz",
+          "sha256": "173259ffbea334ee2d156e6fce1c4dc2c3cd13675ff837ee1be097f919bc67fb",
+          "size": 7572,
+          "count": 4
+        },
+        {
+          "id": "dynamic-super-983e4bcd",
+          "name": "Dynamic super",
+          "asset": "dynamic-super-983e4bcd.json.gz",
+          "sha256": "2508386f4d70567916e787afb763d5471d16f07591c2e490d9906baff73a5e8b",
+          "size": 12830,
+          "count": 8
+        },
+        {
+          "id": "dynamic-urban-052588dc",
+          "name": "Dynamic urban",
+          "asset": "dynamic-urban-052588dc.json.gz",
+          "sha256": "8e258b9e349548c7d9fdda77b485dccb942999312de1cde2b4f8fbd9104714a3",
+          "size": 4535,
+          "count": 2
+        },
+        {
+          "id": "dynamic-yoga-deaff008",
+          "name": "Dynamic yoga",
+          "asset": "dynamic-yoga-deaff008.json.gz",
+          "sha256": "71522a01ab699480a621b366d7016df3a7accf080ad1e8d68e22839d081bba58",
+          "size": 8154,
+          "count": 5
+        },
         {
           "id": "category-2db01b15",
           "name": "全身手势",
@@ -30,6 +158,46 @@
           "sha256": "4bf9e2668f645edfb956426de08a91e9ee8b3ab11a5a30b0899f5d60a431bbc9",
           "size": 4830,
           "count": 4
+        }
+      ]
+    },
+    {
+      "id": "dreamhorse-hand",
+      "version": "1.1.0",
+      "name": "DreamHorse Hand",
+      "kind": "pose",
+      "categories": [
+        {
+          "id": "hands-base-75899ce8",
+          "name": "Hands base",
+          "asset": "hands-base-75899ce8.json.gz",
+          "sha256": "fd2b0abe2a4ca3a3b1c44369d85e36cc6a371fc5f3b6620ff24c3cb927859b72",
+          "size": 13039,
+          "count": 18
+        },
+        {
+          "id": "hands-other-209aa86f",
+          "name": "Hands other",
+          "asset": "hands-other-209aa86f.json.gz",
+          "sha256": "27c27740fc47defe602bfabdfa53845fe266c306e2329fa5253f22adfcf12da6",
+          "size": 20705,
+          "count": 28
+        },
+        {
+          "id": "hands-signs-a8ebb730",
+          "name": "Hands signs",
+          "asset": "hands-signs-a8ebb730.json.gz",
+          "sha256": "8fa0a528de20f24151b5d6c10d803fda1d823fe750269587355085906082c8fa",
+          "size": 31402,
+          "count": 46
+        },
+        {
+          "id": "hands-weapons-72446dd0",
+          "name": "Hands weapons",
+          "asset": "hands-weapons-72446dd0.json.gz",
+          "sha256": "b94b88f2134e4f4bd4e6b31fa58cd4c86f62160a20254500d53eda6120987e0f",
+          "size": 13535,
+          "count": 18
         }
       ]
     }
