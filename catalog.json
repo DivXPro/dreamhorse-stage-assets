@@ -3,7 +3,7 @@
   "packs": [
     {
       "id": "dreamhorse-pose",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "name": "DreamHorse Pose",
       "kind": "pose",
       "categories": [
@@ -15,8 +15,8 @@
             "zh-CN": "庆祝"
           },
           "asset": "dynamic-celebration-4cfc8bab.json.gz",
-          "sha256": "85e2b13f2f9afb5ef9cdb0eb8e7732103db37b07e17116aa4a498820bcc222ad",
-          "size": 16418,
+          "sha256": "4da35b052ebc1ea4ae21a816993835c4bec6c0ee01cfdbc9aadb0fd733edd5ee",
+          "size": 376655,
           "count": 10
         },
         {
@@ -27,8 +27,8 @@
             "zh-CN": "打斗"
           },
           "asset": "dynamic-combat-53a90095.json.gz",
-          "sha256": "43dc299ac211f9a81d9f16924772753d1bb23122fac4a79b25901300f7d7f8f1",
-          "size": 4733,
+          "sha256": "5194f1ea4400e3cf2c9ee751b3c40700f59265fef7e41af13532f69f4f353122",
+          "size": 74287,
           "count": 2
         },
         {
@@ -39,8 +39,8 @@
             "zh-CN": "双人"
           },
           "asset": "dynamic-couples-daf647f7.json.gz",
-          "sha256": "2add8d6e3a97c2fb4d23d2379a9d007f836012bac05a9f564db4bb2e8f5196bf",
-          "size": 4723,
+          "sha256": "80222133c0abc939f6861ed4f6db1c3ceabc7a883aee9aebd584828c7355b269",
+          "size": 99063,
           "count": 2
         },
         {
@@ -51,8 +51,8 @@
             "zh-CN": "跳舞"
           },
           "asset": "dynamic-dancing-6c72ef19.json.gz",
-          "sha256": "ed16c46d2a6d83a5e6194158c4a83b045c4fc249153130ad76293ac0249108d2",
-          "size": 4546,
+          "sha256": "6d80141864aebad4a1fd85d1608f53392bc74d0948962f59a56ce1a97e74355b",
+          "size": 62182,
           "count": 2
         },
         {
@@ -63,8 +63,8 @@
             "zh-CN": "健身"
           },
           "asset": "dynamic-exercise-5e3564e0.json.gz",
-          "sha256": "087bb30768448749601a5768a5a2c9626955586c9d1db39abef0806212f2f956",
-          "size": 4744,
+          "sha256": "209b5fa43a23265e1d24088caf1f318d66b8da752bb0ad80ac28f8a9dc457e40",
+          "size": 66305,
           "count": 2
         },
         {
@@ -75,8 +75,8 @@
             "zh-CN": "坠落"
           },
           "asset": "dynamic-falling-8ef32240.json.gz",
-          "sha256": "5452570559283e538ded60269c9da3eb61df27edc563f7bce868c5fb4b8389d2",
-          "size": 4498,
+          "sha256": "bc308f62862966503bd1d01fbdbaa4ff4afc595d21814380aef53bd6dfbe2a03",
+          "size": 73312,
           "count": 2
         },
         {
@@ -87,8 +87,8 @@
             "zh-CN": "恐怖"
           },
           "asset": "dynamic-horror-37e6ff10.json.gz",
-          "sha256": "48e99af3fa434318b7c3c6ef098f0220502942ccd7960588cab2d92462e5ef70",
-          "size": 4671,
+          "sha256": "aeae9b45df1fee7722a104a86fc854dbf8ef031135866071be31dbe86cb9bdb0",
+          "size": 78734,
           "count": 2
         },
         {
@@ -99,8 +99,8 @@
             "zh-CN": "海报"
           },
           "asset": "dynamic-pinups-c5d57cdf.json.gz",
-          "sha256": "89eb00b2e7ccaf1cb2ec647fe973bed98a887db1ad684c6146e4e494c00b97e5",
-          "size": 4607,
+          "sha256": "149ecc1a664f2f5945d9743825a31898e92587c2174de05271706193b5a994f6",
+          "size": 81986,
           "count": 2
         },
         {
@@ -111,8 +111,8 @@
             "zh-CN": "泳池"
           },
           "asset": "dynamic-pool-1458135a.json.gz",
-          "sha256": "fdf1c1547549a33a42bc7cf2a513902fdf5507563d5d6e05e9ebaa92ff21ac34",
-          "size": 4659,
+          "sha256": "9713e55ef95527cfb54f5c74dbe45892ced065f3d70ea6e64841086a921665d5",
+          "size": 49431,
           "count": 2
         },
         {
@@ -123,8 +123,8 @@
             "zh-CN": "坐姿"
           },
           "asset": "dynamic-sitting-50e418ec.json.gz",
-          "sha256": "e4b6db81adde49892bd525a655a864be9db8b936fb886766fe11af0a43f3f12d",
-          "size": 10702,
+          "sha256": "675dfd1e21621347ae2ada26820a8b6eb193315e699846faf7511b147d953a8a",
+          "size": 234907,
           "count": 6
         },
         {
@@ -135,8 +135,8 @@
             "zh-CN": "社交"
           },
           "asset": "dynamic-socializing-a56856ab.json.gz",
-          "sha256": "e6b633adffdd9ae6b363fab7e2d67ba6ddbac860b146e10a2cde55be3c8ee287",
-          "size": 6358,
+          "sha256": "4b3b59442838235d045bbf53cbe5e57431893dd78287e38e198a7b3418cd9ef3",
+          "size": 110041,
           "count": 3
         },
         {
@@ -147,8 +147,8 @@
             "zh-CN": "运动"
           },
           "asset": "dynamic-sporting-d9c38f14.json.gz",
-          "sha256": "0010584bedbc7eb28531cf264acda9260a54b04c02494317ef858af89499b3c2",
-          "size": 7522,
+          "sha256": "ebb4585c81c087f401f001a4804bfd6c90ee86147c290858c16354bfc07a9bbd",
+          "size": 153140,
           "count": 4
         },
         {
@@ -159,8 +159,8 @@
             "zh-CN": "站立"
           },
           "asset": "dynamic-standing-78949c03.json.gz",
-          "sha256": "1ee747a2529b1ad1be2d0b699af45b8584d54044551685a0f794cd3863dd45b8",
-          "size": 7661,
+          "sha256": "3ca8d47cf09f4d6e9bca187a398dea1b6a6483300a16143f2d25a379105b9060",
+          "size": 162762,
           "count": 4
         },
         {
@@ -171,8 +171,8 @@
             "zh-CN": "超级英雄"
           },
           "asset": "dynamic-super-983e4bcd.json.gz",
-          "sha256": "98040c07ccdf9dc8adc12fe6db61595dd6470e7cc256694d14d0faff21498b6c",
-          "size": 12972,
+          "sha256": "5a4cc8839bdb192fdfc4e50de64d88ce9384044c4654ee4d3d7abcf36414953a",
+          "size": 314813,
           "count": 8
         },
         {
@@ -183,8 +183,8 @@
             "zh-CN": "街头"
           },
           "asset": "dynamic-urban-052588dc.json.gz",
-          "sha256": "6948c649c432fa7a7ddd9959ba846bfb33eb62ebfeb816ed615ee363eb024950",
-          "size": 4588,
+          "sha256": "fa2142942d9ce5bb503cac6b1b71b95f27398773c3abb141eb3d023752b404eb",
+          "size": 71553,
           "count": 2
         },
         {
@@ -195,8 +195,8 @@
             "zh-CN": "瑜伽"
           },
           "asset": "dynamic-yoga-deaff008.json.gz",
-          "sha256": "2fbb4b247304bc1f162d2994a3131ca98017ecf30616834b5049774c3d660535",
-          "size": 8200,
+          "sha256": "7e95da1eec160d31141a43f10e715bfc0e707163b91396fe995d1552809c4637",
+          "size": 257659,
           "count": 5
         },
         {
@@ -207,8 +207,8 @@
             "zh-CN": "全身手势"
           },
           "asset": "category-2db01b15.json.gz",
-          "sha256": "8ef1577710c97440f47949dbc7cb6d9c385164130a41ecb18efbff5448c2d073",
-          "size": 4705,
+          "sha256": "3d2e036b2a9dfb6ef5c7ac3bead3180f51dd034f00bfd8492bfaef775cb73c68",
+          "size": 148092,
           "count": 4
         },
         {
@@ -219,8 +219,8 @@
             "zh-CN": "地面与坐姿"
           },
           "asset": "category-36379a38.json.gz",
-          "sha256": "7feeca2e6c1732a5702b6fa2e94b1f17cab2cdc6c8b10f55d375245465ae4b18",
-          "size": 4999,
+          "sha256": "74f33d32c0ce769d6a3cfd636ddd0504a6636040d2189b59629cd01e33f76443",
+          "size": 154992,
           "count": 4
         },
         {
@@ -231,15 +231,15 @@
             "zh-CN": "站立与步态"
           },
           "asset": "category-5f2ef688.json.gz",
-          "sha256": "dc964ff094c4349f7dca7285755dd293f6f33fcab2305dc259c14d4265ce1f50",
-          "size": 4895,
+          "sha256": "1b4287ba226f961ce715ee6836f99847d9b431a1d0897de631b3b0df62e6df80",
+          "size": 166931,
           "count": 4
         }
       ]
     },
     {
       "id": "dreamhorse-hand",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "name": "DreamHorse Hand",
       "kind": "pose",
       "categories": [
@@ -251,8 +251,8 @@
             "zh-CN": "基础"
           },
           "asset": "hands-base-75899ce8.json.gz",
-          "sha256": "95b59818f498aea0f6b09735839a348fcd42180e8cece2a0fade8ef6a1ebed47",
-          "size": 13227,
+          "sha256": "cc67f916d561bb2d84313aa8c4c6e01a8f75783443d7437f8073beeefbf50819",
+          "size": 167493,
           "count": 18
         },
         {
@@ -263,8 +263,8 @@
             "zh-CN": "其他"
           },
           "asset": "hands-other-209aa86f.json.gz",
-          "sha256": "edee9793d63b0a3a61f013834cd10c17535c2a2133b80ae153bb0d30234e2da2",
-          "size": 21067,
+          "sha256": "48a2aa0acd40400613cbc09fb1fbbecc9167b82352d9b69a212317f24507f1b8",
+          "size": 251243,
           "count": 28
         },
         {
@@ -275,8 +275,8 @@
             "zh-CN": "手势"
           },
           "asset": "hands-signs-a8ebb730.json.gz",
-          "sha256": "c658e744cdeed2aa0cf1890d7c32b057107cf0764eef6983899e09f83370da20",
-          "size": 32057,
+          "sha256": "e222a1dd843ebb6691b339fea0be97c86b2726821360ad51127f9e36ce2a9d3b",
+          "size": 447414,
           "count": 46
         },
         {
@@ -287,8 +287,8 @@
             "zh-CN": "持握"
           },
           "asset": "hands-weapons-72446dd0.json.gz",
-          "sha256": "bd2c417d9ecb72b67510f343883077da208dc4f4c8e9dac2cd2041564b607a58",
-          "size": 13787,
+          "sha256": "ed18e1f7ba3ba40e9b78a4af9c31f21a50379d776db545b95d31964c8e36854e",
+          "size": 147540,
           "count": 18
         }
       ]
