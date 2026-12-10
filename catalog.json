@@ -239,7 +239,7 @@
     },
     {
       "id": "dreamhorse-hand",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "name": "DreamHorse Hand",
       "kind": "pose",
       "categories": [
@@ -251,9 +251,9 @@
             "zh-CN": "基础"
           },
           "asset": "hands-base-75899ce8.json.gz",
-          "sha256": "cc67f916d561bb2d84313aa8c4c6e01a8f75783443d7437f8073beeefbf50819",
-          "size": 167493,
-          "count": 18
+          "sha256": "b052a486f7d1591cafeb8b2c5362a33fe9fec03d47e02b2e49cff4264b1d0ad0",
+          "size": 579793,
+          "count": 20
         },
         {
           "id": "hands-other-209aa86f",
