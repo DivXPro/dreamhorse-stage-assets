@@ -1,0 +1,10 @@
+DreamHorse Pose
+
+Contains procedurally generated foundation pose data from @dreamerbird/camera-studio.
+The data was converted to static glTF 2.0 GLB and packaged for DreamLoom.
+
+Theatre.js
+Copyright the original Theatre.js authors (see git history of theatre-js/theatre).
+
+Camera Studio is maintained by the @dreamerbird scope maintainers in a fork
+of theatre-js/theatre at commit 6ea82b9 (Apache License 2.0).
