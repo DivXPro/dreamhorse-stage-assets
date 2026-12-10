@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "packs": [
+    {
+      "id": "dreamhorse-pose",
+      "version": "1.0.0",
+      "name": "DreamHorse Pose",
+      "kind": "pose",
+      "categories": [
+        {
+          "id": "category-2db01b15",
+          "name": "全身手势",
+          "asset": "category-2db01b15.json.gz",
+          "sha256": "219cdf69ba330b70195a3c75b7cd945056196658d86b2146e176c08be65e6be9",
+          "size": 4636,
+          "count": 4
+        },
+        {
+          "id": "category-36379a38",
+          "name": "地面与坐姿",
+          "asset": "category-36379a38.json.gz",
+          "sha256": "237c674160c8b358b2077e868ce418ff08408a9d25738876a042f63415027ffb",
+          "size": 4938,
+          "count": 4
+        },
+        {
+          "id": "category-5f2ef688",
+          "name": "站立与步态",
+          "asset": "category-5f2ef688.json.gz",
+          "sha256": "4bf9e2668f645edfb956426de08a91e9ee8b3ab11a5a30b0899f5d60a431bbc9",
+          "size": 4830,
+          "count": 4
+        }
+      ]
+    }
+  ]
+}
