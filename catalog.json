@@ -3,200 +3,292 @@
   "packs": [
     {
       "id": "dreamhorse-pose",
-      "version": "1.1.0",
+      "version": "1.3.0",
       "name": "DreamHorse Pose",
       "kind": "pose",
       "categories": [
         {
           "id": "dynamic-celebration-4cfc8bab",
-          "name": "Dynamic celebration",
+          "name": "Celebration",
+          "nameI18n": {
+            "en": "Celebration",
+            "zh-CN": "庆祝"
+          },
           "asset": "dynamic-celebration-4cfc8bab.json.gz",
-          "sha256": "74e7cda9c5d7735598d0cbf45ab4b1ba784ce70360c87e2b4b48692d2055d84c",
-          "size": 16266,
+          "sha256": "85e2b13f2f9afb5ef9cdb0eb8e7732103db37b07e17116aa4a498820bcc222ad",
+          "size": 16418,
           "count": 10
         },
         {
           "id": "dynamic-combat-53a90095",
-          "name": "Dynamic combat",
+          "name": "Combat",
+          "nameI18n": {
+            "en": "Combat",
+            "zh-CN": "打斗"
+          },
           "asset": "dynamic-combat-53a90095.json.gz",
-          "sha256": "ea75e24fdf390582f04fb16e15b8987cdfea56820b8e7ec06139676f43f47620",
-          "size": 4693,
+          "sha256": "43dc299ac211f9a81d9f16924772753d1bb23122fac4a79b25901300f7d7f8f1",
+          "size": 4733,
           "count": 2
         },
         {
           "id": "dynamic-couples-daf647f7",
-          "name": "Dynamic couples",
+          "name": "Couples",
+          "nameI18n": {
+            "en": "Couples",
+            "zh-CN": "双人"
+          },
           "asset": "dynamic-couples-daf647f7.json.gz",
-          "sha256": "14adc23e7daf1a318095d3a90ae2a9d37fe4cd334209cd2f9fe325f872eb819c",
-          "size": 4682,
+          "sha256": "2add8d6e3a97c2fb4d23d2379a9d007f836012bac05a9f564db4bb2e8f5196bf",
+          "size": 4723,
           "count": 2
         },
         {
           "id": "dynamic-dancing-6c72ef19",
-          "name": "Dynamic dancing",
+          "name": "Dancing",
+          "nameI18n": {
+            "en": "Dancing",
+            "zh-CN": "跳舞"
+          },
           "asset": "dynamic-dancing-6c72ef19.json.gz",
-          "sha256": "53c12fad1989c2bd666a65cb37fa1ef161742d16b8dc5743b9bd1e74674c39d5",
-          "size": 4510,
+          "sha256": "ed16c46d2a6d83a5e6194158c4a83b045c4fc249153130ad76293ac0249108d2",
+          "size": 4546,
           "count": 2
         },
         {
           "id": "dynamic-exercise-5e3564e0",
-          "name": "Dynamic exercise",
+          "name": "Exercise",
+          "nameI18n": {
+            "en": "Exercise",
+            "zh-CN": "健身"
+          },
           "asset": "dynamic-exercise-5e3564e0.json.gz",
-          "sha256": "a5355cb0cc3c00f049217bfa0943f973074c09916f78274f47c7ed9ddafd399d",
-          "size": 4699,
+          "sha256": "087bb30768448749601a5768a5a2c9626955586c9d1db39abef0806212f2f956",
+          "size": 4744,
           "count": 2
         },
         {
           "id": "dynamic-falling-8ef32240",
-          "name": "Dynamic falling",
+          "name": "Falling",
+          "nameI18n": {
+            "en": "Falling",
+            "zh-CN": "坠落"
+          },
           "asset": "dynamic-falling-8ef32240.json.gz",
-          "sha256": "6ad41a700dd49f4f81bcc34ffa9d8d1ed06887eea5c321d59b65be4fbaced4d0",
-          "size": 4482,
+          "sha256": "5452570559283e538ded60269c9da3eb61df27edc563f7bce868c5fb4b8389d2",
+          "size": 4498,
           "count": 2
         },
         {
           "id": "dynamic-horror-37e6ff10",
-          "name": "Dynamic horror",
+          "name": "Horror",
+          "nameI18n": {
+            "en": "Horror",
+            "zh-CN": "恐怖"
+          },
           "asset": "dynamic-horror-37e6ff10.json.gz",
-          "sha256": "bd4154be8acb3d4eec40df55f26fa22975db9415e1d5ec37a1d5471ee4fbf50b",
-          "size": 4614,
+          "sha256": "48e99af3fa434318b7c3c6ef098f0220502942ccd7960588cab2d92462e5ef70",
+          "size": 4671,
           "count": 2
         },
         {
           "id": "dynamic-pinups-c5d57cdf",
-          "name": "Dynamic pinups",
+          "name": "Pinups",
+          "nameI18n": {
+            "en": "Pinups",
+            "zh-CN": "海报"
+          },
           "asset": "dynamic-pinups-c5d57cdf.json.gz",
-          "sha256": "813f72d7c9891a3177a2dff3c727679d8efdb7376ea781c287252a959bffd318",
-          "size": 4560,
+          "sha256": "89eb00b2e7ccaf1cb2ec647fe973bed98a887db1ad684c6146e4e494c00b97e5",
+          "size": 4607,
           "count": 2
         },
         {
           "id": "dynamic-pool-1458135a",
-          "name": "Dynamic pool",
+          "name": "Pool",
+          "nameI18n": {
+            "en": "Pool",
+            "zh-CN": "泳池"
+          },
           "asset": "dynamic-pool-1458135a.json.gz",
-          "sha256": "de02e1ab77eeca93dfd4ba0a13294bda6a2faee713f71820828b8477ae20374b",
-          "size": 4584,
+          "sha256": "fdf1c1547549a33a42bc7cf2a513902fdf5507563d5d6e05e9ebaa92ff21ac34",
+          "size": 4659,
           "count": 2
         },
         {
           "id": "dynamic-sitting-50e418ec",
-          "name": "Dynamic sitting",
+          "name": "Sitting",
+          "nameI18n": {
+            "en": "Sitting",
+            "zh-CN": "坐姿"
+          },
           "asset": "dynamic-sitting-50e418ec.json.gz",
-          "sha256": "6172e61e7799588c6002c178ae8a0427c1b0451c4a7118a8f07cf6ce6c6b2e26",
-          "size": 10598,
+          "sha256": "e4b6db81adde49892bd525a655a864be9db8b936fb886766fe11af0a43f3f12d",
+          "size": 10702,
           "count": 6
         },
         {
           "id": "dynamic-socializing-a56856ab",
-          "name": "Dynamic socializing",
+          "name": "Socializing",
+          "nameI18n": {
+            "en": "Socializing",
+            "zh-CN": "社交"
+          },
           "asset": "dynamic-socializing-a56856ab.json.gz",
-          "sha256": "43b0c5939c486b1edc89c9a0cd672324de85865603c0cffe45f635a31f2635bf",
-          "size": 6289,
+          "sha256": "e6b633adffdd9ae6b363fab7e2d67ba6ddbac860b146e10a2cde55be3c8ee287",
+          "size": 6358,
           "count": 3
         },
         {
           "id": "dynamic-sporting-d9c38f14",
-          "name": "Dynamic sporting",
+          "name": "Sports",
+          "nameI18n": {
+            "en": "Sports",
+            "zh-CN": "运动"
+          },
           "asset": "dynamic-sporting-d9c38f14.json.gz",
-          "sha256": "590a6d55b5daa090554708afeee21df0142f4c16a379078df56365f51e64f62d",
-          "size": 7430,
+          "sha256": "0010584bedbc7eb28531cf264acda9260a54b04c02494317ef858af89499b3c2",
+          "size": 7522,
           "count": 4
         },
         {
           "id": "dynamic-standing-78949c03",
-          "name": "Dynamic standing",
+          "name": "Standing",
+          "nameI18n": {
+            "en": "Standing",
+            "zh-CN": "站立"
+          },
           "asset": "dynamic-standing-78949c03.json.gz",
-          "sha256": "173259ffbea334ee2d156e6fce1c4dc2c3cd13675ff837ee1be097f919bc67fb",
-          "size": 7572,
+          "sha256": "1ee747a2529b1ad1be2d0b699af45b8584d54044551685a0f794cd3863dd45b8",
+          "size": 7661,
           "count": 4
         },
         {
           "id": "dynamic-super-983e4bcd",
-          "name": "Dynamic super",
+          "name": "Superheroes",
+          "nameI18n": {
+            "en": "Superheroes",
+            "zh-CN": "超级英雄"
+          },
           "asset": "dynamic-super-983e4bcd.json.gz",
-          "sha256": "2508386f4d70567916e787afb763d5471d16f07591c2e490d9906baff73a5e8b",
-          "size": 12830,
+          "sha256": "98040c07ccdf9dc8adc12fe6db61595dd6470e7cc256694d14d0faff21498b6c",
+          "size": 12972,
           "count": 8
         },
         {
           "id": "dynamic-urban-052588dc",
-          "name": "Dynamic urban",
+          "name": "Urban",
+          "nameI18n": {
+            "en": "Urban",
+            "zh-CN": "街头"
+          },
           "asset": "dynamic-urban-052588dc.json.gz",
-          "sha256": "8e258b9e349548c7d9fdda77b485dccb942999312de1cde2b4f8fbd9104714a3",
-          "size": 4535,
+          "sha256": "6948c649c432fa7a7ddd9959ba846bfb33eb62ebfeb816ed615ee363eb024950",
+          "size": 4588,
           "count": 2
         },
         {
           "id": "dynamic-yoga-deaff008",
-          "name": "Dynamic yoga",
+          "name": "Yoga",
+          "nameI18n": {
+            "en": "Yoga",
+            "zh-CN": "瑜伽"
+          },
           "asset": "dynamic-yoga-deaff008.json.gz",
-          "sha256": "71522a01ab699480a621b366d7016df3a7accf080ad1e8d68e22839d081bba58",
-          "size": 8154,
+          "sha256": "2fbb4b247304bc1f162d2994a3131ca98017ecf30616834b5049774c3d660535",
+          "size": 8200,
           "count": 5
         },
         {
           "id": "category-2db01b15",
-          "name": "全身手势",
+          "name": "Gestures",
+          "nameI18n": {
+            "en": "Gestures",
+            "zh-CN": "全身手势"
+          },
           "asset": "category-2db01b15.json.gz",
-          "sha256": "219cdf69ba330b70195a3c75b7cd945056196658d86b2146e176c08be65e6be9",
-          "size": 4636,
+          "sha256": "8ef1577710c97440f47949dbc7cb6d9c385164130a41ecb18efbff5448c2d073",
+          "size": 4705,
           "count": 4
         },
         {
           "id": "category-36379a38",
-          "name": "地面与坐姿",
+          "name": "Floor and Sitting",
+          "nameI18n": {
+            "en": "Floor and Sitting",
+            "zh-CN": "地面与坐姿"
+          },
           "asset": "category-36379a38.json.gz",
-          "sha256": "237c674160c8b358b2077e868ce418ff08408a9d25738876a042f63415027ffb",
-          "size": 4938,
+          "sha256": "7feeca2e6c1732a5702b6fa2e94b1f17cab2cdc6c8b10f55d375245465ae4b18",
+          "size": 4999,
           "count": 4
         },
         {
           "id": "category-5f2ef688",
-          "name": "站立与步态",
+          "name": "Standing and Walking",
+          "nameI18n": {
+            "en": "Standing and Walking",
+            "zh-CN": "站立与步态"
+          },
           "asset": "category-5f2ef688.json.gz",
-          "sha256": "4bf9e2668f645edfb956426de08a91e9ee8b3ab11a5a30b0899f5d60a431bbc9",
-          "size": 4830,
+          "sha256": "dc964ff094c4349f7dca7285755dd293f6f33fcab2305dc259c14d4265ce1f50",
+          "size": 4895,
           "count": 4
         }
       ]
     },
     {
       "id": "dreamhorse-hand",
-      "version": "1.1.0",
+      "version": "1.3.0",
       "name": "DreamHorse Hand",
       "kind": "pose",
       "categories": [
         {
           "id": "hands-base-75899ce8",
-          "name": "Hands base",
+          "name": "Basic",
+          "nameI18n": {
+            "en": "Basic",
+            "zh-CN": "基础"
+          },
           "asset": "hands-base-75899ce8.json.gz",
-          "sha256": "fd2b0abe2a4ca3a3b1c44369d85e36cc6a371fc5f3b6620ff24c3cb927859b72",
-          "size": 13039,
+          "sha256": "95b59818f498aea0f6b09735839a348fcd42180e8cece2a0fade8ef6a1ebed47",
+          "size": 13227,
           "count": 18
         },
         {
           "id": "hands-other-209aa86f",
-          "name": "Hands other",
+          "name": "Other",
+          "nameI18n": {
+            "en": "Other",
+            "zh-CN": "其他"
+          },
           "asset": "hands-other-209aa86f.json.gz",
-          "sha256": "27c27740fc47defe602bfabdfa53845fe266c306e2329fa5253f22adfcf12da6",
-          "size": 20705,
+          "sha256": "edee9793d63b0a3a61f013834cd10c17535c2a2133b80ae153bb0d30234e2da2",
+          "size": 21067,
           "count": 28
         },
         {
           "id": "hands-signs-a8ebb730",
-          "name": "Hands signs",
+          "name": "Signs",
+          "nameI18n": {
+            "en": "Signs",
+            "zh-CN": "手势"
+          },
           "asset": "hands-signs-a8ebb730.json.gz",
-          "sha256": "8fa0a528de20f24151b5d6c10d803fda1d823fe750269587355085906082c8fa",
-          "size": 31402,
+          "sha256": "c658e744cdeed2aa0cf1890d7c32b057107cf0764eef6983899e09f83370da20",
+          "size": 32057,
           "count": 46
         },
         {
           "id": "hands-weapons-72446dd0",
-          "name": "Hands weapons",
+          "name": "Holding",
+          "nameI18n": {
+            "en": "Holding",
+            "zh-CN": "持握"
+          },
           "asset": "hands-weapons-72446dd0.json.gz",
-          "sha256": "b94b88f2134e4f4bd4e6b31fa58cd4c86f62160a20254500d53eda6120987e0f",
-          "size": 13535,
+          "sha256": "bd2c417d9ecb72b67510f343883077da208dc4f4c8e9dac2cd2041564b607a58",
+          "size": 13787,
           "count": 18
         }
       ]
