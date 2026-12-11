@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "packs": [
+    {
+      "id": "dreamhorse-pose",
+      "version": "1.4.0",
+      "images": ["manny-poses.png"]
+    },
+    {
+      "id": "dreamhorse-hand",
+      "version": "1.5.0",
+      "images": ["quinn-hands.png"]
+    }
+  ]
+}
