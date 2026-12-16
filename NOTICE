@@ -8,3 +8,17 @@ Copyright the original Theatre.js authors (see git history of theatre-js/theatre
 
 Camera Studio is maintained by the @dreamerbird scope maintainers in a fork
 of theatre-js/theatre at commit 6ea82b9 (Apache License 2.0).
+
+DreamHorse Animation
+
+Contains animation data from Quaternius' Universal Animation Library and the
+KinemIQ Free Animation Pack, both released under CC0 1.0. The animations were
+retargeted to the DreamHorse mannequin skeleton. Source details and hashes are
+recorded in sources/cc0-animation-library/manifest.json.
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Animation previews depict Manny, derived from Epic Games' Unreal Engine 5
+Third Person template mannequin. Epic Games retains rights to that asset.
+Unreal is a trademark or registered trademark of Epic Games, Inc.
+Unreal Engine, Copyright 1998–2026, Epic Games, Inc. All rights reserved.
+See https://www.unrealengine.com/eula/unreal for the applicable terms.

@@ -1,0 +1,51 @@
+Crouch_Fwd_Loop	Crouch Walk	蹲姿行走	locomotion
+Crouch_Idle_Loop	Crouch Idle	蹲姿待机	locomotion
+Dance_Loop	Dance	跳舞	daily
+Death01	Fall and Die	倒地身亡	combat
+Driving_Loop	Drive	驾驶	daily
+Fixing_Kneeling	Kneeling Repair	跪姿修理	daily
+Hit_Chest	Chest Hit Reaction	胸部受击反应	combat
+Hit_Head	Head Hit Reaction	头部受击反应	combat
+Idle_Loop	Idle	待机	locomotion
+Idle_Talking_Loop	Talking Idle	交谈待机	daily
+Idle_Torch_Loop	Hold Torch	持火把待机	daily
+Interact	Interact	互动	daily
+Jog_Fwd_Loop	Jog Forward	向前慢跑	locomotion
+Jump_Land	Jump Landing	跳跃落地	locomotion
+Jump_Loop	Jump in Air	空中跳跃	locomotion
+Jump_Start	Jump Takeoff	起跳	locomotion
+PickUp_Table	Pick Up from Table	从桌上拿取物品	daily
+Pistol_Aim_Down	Aim Pistol Down	手枪向下瞄准	combat
+Pistol_Aim_Up	Aim Pistol Up	手枪向上瞄准	combat
+Pistol_Idle_Loop	Pistol Idle	持手枪待机	combat
+Pistol_Reload	Reload Pistol	装填手枪	combat
+Pistol_Shoot	Fire Pistol	手枪射击	combat
+Punch_Cross	Cross Punch	直拳	combat
+Punch_Jab	Jab	刺拳	combat
+Push_Loop	Push	推物	daily
+Roll	Roll	翻滚	locomotion
+Sitting_Enter	Sit Down	坐下	daily
+Sitting_Exit	Stand Up from Sitting	从坐姿起身	daily
+Sitting_Idle_Loop	Sitting Idle	坐姿待机	daily
+Sitting_Talking_Loop	Sitting and Talking	坐姿交谈	daily
+Spell_Simple_Enter	Begin Casting	开始施法	magic
+Spell_Simple_Exit	Finish Casting	结束施法	magic
+Spell_Simple_Idle_Loop	Casting Idle	施法待机	magic
+Spell_Simple_Shoot	Cast Spell	释放法术	magic
+Sprint_Loop	Sprint	冲刺	locomotion
+Swim_Fwd_Loop	Swim Forward	向前游泳	water
+Swim_Idle_Loop	Swim Idle	游泳待机	water
+Sword_Attack	Sword Attack	挥剑攻击	combat
+Sword_Idle	Sword Idle	持剑待机	combat
+Walk_Formal_Loop	Formal Walk	正式行走	locomotion
+Walk_Loop	Walk Forward	向前行走	locomotion
+kinemiq:Block_with_the_sword	Sword Block	持剑格挡	combat
+kinemiq:Hit_knockback	Hit Knockback	受击后退	combat
+kinemiq:Idle_arms_folded_waiting	Arms Folded Idle	抱臂待机	daily
+kinemiq:Idle_zombie	Zombie Idle	僵尸待机	zombie
+kinemiq:Move_climb_up_1_m	Climb One Meter	攀爬一米	locomotion
+kinemiq:Move_get_up_from_the_ground	Get Up from Ground	从地面起身	daily
+kinemiq:Punch_hook_right_2	Right Hook	右勾拳	combat
+kinemiq:Strike_zombie_scratch	Zombie Scratch	僵尸抓挠	zombie
+kinemiq:Walk_carrying	Carry and Walk	持物行走	daily
+kinemiq:Walk_zombie_forwards	Zombie Walk	僵尸行走	zombie

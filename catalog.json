@@ -292,6 +292,90 @@
           "count": 18
         }
       ]
+    },
+    {
+      "id": "dreamhorse-animation",
+      "version": "1.0.0",
+      "name": "DreamHorse Animation",
+      "nameI18n": {
+        "en": "DreamHorse Animation",
+        "zh-CN": "DreamHorse 动画"
+      },
+      "kind": "animation",
+      "categories": [
+        {
+          "id": "locomotion",
+          "name": "Locomotion",
+          "nameI18n": {
+            "en": "Locomotion",
+            "zh-CN": "移动"
+          },
+          "asset": "locomotion.json.gz",
+          "sha256": "bac6c53efb40b7c625c26b04152141fd05c59e5777cbf686cb79ca899ab04e78",
+          "size": 5179961,
+          "count": 12
+        },
+        {
+          "id": "daily",
+          "name": "Daily Activities",
+          "nameI18n": {
+            "en": "Daily Activities",
+            "zh-CN": "日常活动"
+          },
+          "asset": "daily.json.gz",
+          "sha256": "caa975b8a752c40bf71a3bde12d5968f479cf3c482a20c1c1209ff68849914f7",
+          "size": 7989192,
+          "count": 15
+        },
+        {
+          "id": "combat",
+          "name": "Combat",
+          "nameI18n": {
+            "en": "Combat",
+            "zh-CN": "战斗"
+          },
+          "asset": "combat.json.gz",
+          "sha256": "bdd1486a67dfdcabab335eb1b966e7c09ea38c103ae547b1a6c73d80777a8a1a",
+          "size": 4320016,
+          "count": 15
+        },
+        {
+          "id": "magic",
+          "name": "Magic",
+          "nameI18n": {
+            "en": "Magic",
+            "zh-CN": "魔法"
+          },
+          "asset": "magic.json.gz",
+          "sha256": "14a0cda288ec6eddbb53604d4210d70c79edc05da0d20d9a77a29e145c02bb6d",
+          "size": 1118360,
+          "count": 4
+        },
+        {
+          "id": "water",
+          "name": "Swimming",
+          "nameI18n": {
+            "en": "Swimming",
+            "zh-CN": "游泳"
+          },
+          "asset": "water.json.gz",
+          "sha256": "2ce8109cc2670462618a03490435a266339c858b3225ae3185ee9728d031250e",
+          "size": 1008164,
+          "count": 2
+        },
+        {
+          "id": "zombie",
+          "name": "Zombie",
+          "nameI18n": {
+            "en": "Zombie",
+            "zh-CN": "僵尸"
+          },
+          "asset": "zombie.json.gz",
+          "sha256": "1f8a890fa3d28dae6d03d6e2050b31259a316f74cfbbc6bf9308d0721e47b258",
+          "size": 1258277,
+          "count": 3
+        }
+      ]
     }
   ]
 }

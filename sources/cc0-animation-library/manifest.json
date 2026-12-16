@@ -1,0 +1,21 @@
+{
+  "sources": [
+    {
+      "title": "Universal Animation Library",
+      "author": "Quaternius",
+      "license": "CC0-1.0",
+      "homepage": "https://quaternius.com/packs/universalanimationlibrary.html",
+      "mirror": "https://github.com/Seyamalam/blood-league-kickoff/blob/main/public/assets/vendor/quaternius/universal-animation-library.glb",
+      "file": "quaternius-universal-animation-library.glb",
+      "sha256": "4c748767741a3e495d89667b9a218b690ba9810b9517a12e960780e3ca72c4e9"
+    },
+    {
+      "title": "KinemIQ Free Animation Pack",
+      "author": "Quaternius; retargeted and exported by KinemIQ",
+      "license": "CC0-1.0",
+      "homepage": "https://github.com/Kinemiq/free-game-animations",
+      "file": "kinemiq-cc0-glb.zip",
+      "sha256": "64ca5ab4a92c9da079c5e88ca509391b0a58a24ccf2a1307b16e2f0fc6b23ffc"
+    }
+  ]
+}
