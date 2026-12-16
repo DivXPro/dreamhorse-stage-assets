@@ -17,8 +17,6 @@ retargeted to the DreamHorse mannequin skeleton. Source details and hashes are
 recorded in sources/cc0-animation-library/manifest.json.
 https://creativecommons.org/publicdomain/zero/1.0/
 
-Animation previews depict Manny, derived from Epic Games' Unreal Engine 5
-Third Person template mannequin. Epic Games retains rights to that asset.
-Unreal is a trademark or registered trademark of Epic Games, Inc.
-Unreal Engine, Copyright 1998–2026, Epic Games, Inc. All rights reserved.
-See https://www.unrealengine.com/eula/unreal for the applicable terms.
+Animation previews use the Male model (Y Bot.glb) provided by
+@dreamerbird/workbench 2.2.0. The animation files contain a skeleton and motion
+only; the preview model mesh is not included in the animation files.

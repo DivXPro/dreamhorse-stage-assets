@@ -295,7 +295,7 @@
     },
     {
       "id": "dreamhorse-animation",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "name": "DreamHorse Animation",
       "nameI18n": {
         "en": "DreamHorse Animation",
@@ -311,8 +311,8 @@
             "zh-CN": "移动"
           },
           "asset": "locomotion.json.gz",
-          "sha256": "bac6c53efb40b7c625c26b04152141fd05c59e5777cbf686cb79ca899ab04e78",
-          "size": 5179961,
+          "sha256": "2a3e27faa85b5b6464ea9499dfbe104b2e64da965a384de0df49226740dbe7ff",
+          "size": 8561758,
           "count": 12
         },
         {
@@ -323,8 +323,8 @@
             "zh-CN": "日常活动"
           },
           "asset": "daily.json.gz",
-          "sha256": "caa975b8a752c40bf71a3bde12d5968f479cf3c482a20c1c1209ff68849914f7",
-          "size": 7989192,
+          "sha256": "63b2a9c18f69bdac083d774c3ee746da246b67d343756428081018f78d5f54f0",
+          "size": 13234019,
           "count": 15
         },
         {
@@ -335,8 +335,8 @@
             "zh-CN": "战斗"
           },
           "asset": "combat.json.gz",
-          "sha256": "bdd1486a67dfdcabab335eb1b966e7c09ea38c103ae547b1a6c73d80777a8a1a",
-          "size": 4320016,
+          "sha256": "67947e9245cd7ca1d894b8d71b0329e24d50ca137007fabfc1e3bbe2b31d1a88",
+          "size": 7227758,
           "count": 15
         },
         {
@@ -347,8 +347,8 @@
             "zh-CN": "魔法"
           },
           "asset": "magic.json.gz",
-          "sha256": "14a0cda288ec6eddbb53604d4210d70c79edc05da0d20d9a77a29e145c02bb6d",
-          "size": 1118360,
+          "sha256": "5a2ffb4fd7f1735c30059220c4b5e46599b72bb85400454f8fcc6bf1591f33c2",
+          "size": 1802661,
           "count": 4
         },
         {
@@ -359,8 +359,8 @@
             "zh-CN": "游泳"
           },
           "asset": "water.json.gz",
-          "sha256": "2ce8109cc2670462618a03490435a266339c858b3225ae3185ee9728d031250e",
-          "size": 1008164,
+          "sha256": "2813edbcf03cacfe18ce89b660ff3345492eefa9aae53a38081422ce5342939a",
+          "size": 1587856,
           "count": 2
         },
         {
@@ -371,8 +371,8 @@
             "zh-CN": "僵尸"
           },
           "asset": "zombie.json.gz",
-          "sha256": "1f8a890fa3d28dae6d03d6e2050b31259a316f74cfbbc6bf9308d0721e47b258",
-          "size": 1258277,
+          "sha256": "617e96b1af7b651c5761d11977a327593c9037112c3a3e174f3bcb2633c5c642",
+          "size": 2044181,
           "count": 3
         }
       ]

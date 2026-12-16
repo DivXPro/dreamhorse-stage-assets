@@ -7,8 +7,8 @@ import { dirname, join, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { gzipSync } from 'node:zlib'
 
-const [dreamloom, destination] = process.argv.slice(2)
-if (!dreamloom || !destination) throw new Error('Expected DreamLoom directory and new output directory')
+const [dreamloom, destination, version] = process.argv.slice(2)
+if (!dreamloom || !destination || !/^(0|[1-9]\d*)\.(0|[1-9]\d*)\.(0|[1-9]\d*)$/.test(version ?? '')) throw new Error('Expected DreamLoom directory, new output directory and version')
 const project = resolve(dirname(fileURLToPath(import.meta.url)), '..')
 const sourceDir = join(project, 'sources/cc0-animation-library')
 const output = resolve(destination)
@@ -47,7 +47,7 @@ try {
   await writeFile(bundlePath, bundle.outputFiles[0].contents)
   const { decodeGlb, encodeGlb, gltfSkeleton, readGltfAnimation, writeGltfAnimation, createMapping, retargetAnimation } = createRequire(bundlePath)(bundlePath)
   const original = decodeGlb(dense)
-  const target = decodeGlb(await readFile(join(web, 'public/mannequins/manny-mixamo.glb')))
+  const target = decodeGlb(await readFile(join(dirname(dirname(webRequire.resolve('@dreamerbird/workbench'))), 'assets/models/Y Bot.glb')))
   const targetSkeleton = gltfSkeleton(target.json)
   const nodes = target.json.nodes.map(({ name, children, translation, rotation, scale, matrix }) => ({
     ...(name && { name }), ...(children && { children }), ...(translation && { translation }),
@@ -75,7 +75,7 @@ try {
       nameI18n: { en: item.en, 'zh-CN': item.zh }, rig: 'rig-16a71e249f45355b', duration: animation.duration, file }
     groups.get(item.category).push({ entry, file, bytes })
   }
-  const pack = { id: 'dreamhorse-animation', version: '1.0.0', name: 'DreamHorse Animation',
+  const pack = { id: 'dreamhorse-animation', version, name: 'DreamHorse Animation',
     nameI18n: { en: 'DreamHorse Animation', 'zh-CN': 'DreamHorse 动画' }, kind: 'animation', categories: [] }
   for (const [category, values] of groups) {
     if (!values.length) continue
