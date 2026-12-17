@@ -295,7 +295,7 @@
     },
     {
       "id": "dreamhorse-animation",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "name": "DreamHorse Animation",
       "nameI18n": {
         "en": "DreamHorse Animation",
@@ -311,9 +311,9 @@
             "zh-CN": "移动"
           },
           "asset": "locomotion.json.gz",
-          "sha256": "2a3e27faa85b5b6464ea9499dfbe104b2e64da965a384de0df49226740dbe7ff",
-          "size": 8561758,
-          "count": 12
+          "sha256": "3824d4ea65948fb4f2ee6b1a22c0ae030bf3921cbbf9c649bb6aa827b35c4a41",
+          "size": 12169960,
+          "count": 19
         },
         {
           "id": "daily",
@@ -323,9 +323,9 @@
             "zh-CN": "日常活动"
           },
           "asset": "daily.json.gz",
-          "sha256": "63b2a9c18f69bdac083d774c3ee746da246b67d343756428081018f78d5f54f0",
-          "size": 13234019,
-          "count": 15
+          "sha256": "ec66ba315e2df7b73402ec7326665f246cd14ab0ddfd073a1e8ca5c14c7262b6",
+          "size": 28475973,
+          "count": 31
         },
         {
           "id": "combat",
@@ -335,9 +335,9 @@
             "zh-CN": "战斗"
           },
           "asset": "combat.json.gz",
-          "sha256": "67947e9245cd7ca1d894b8d71b0329e24d50ca137007fabfc1e3bbe2b31d1a88",
-          "size": 7227758,
-          "count": 15
+          "sha256": "5fca43101bb443c83efa4694c9c04739d706e91cb4cb3a9d43bf0cdeb5da834d",
+          "size": 16846265,
+          "count": 31
         },
         {
           "id": "magic",
@@ -371,9 +371,9 @@
             "zh-CN": "僵尸"
           },
           "asset": "zombie.json.gz",
-          "sha256": "617e96b1af7b651c5761d11977a327593c9037112c3a3e174f3bcb2633c5c642",
-          "size": 2044181,
-          "count": 3
+          "sha256": "09b2d8fb8bc6908713b8629ab4da1bd939d271330ea23d4c0d89bc76adbe3afa",
+          "size": 4075706,
+          "count": 6
         }
       ]
     }

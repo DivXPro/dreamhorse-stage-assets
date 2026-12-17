@@ -16,6 +16,15 @@
       "homepage": "https://github.com/Kinemiq/free-game-animations",
       "file": "kinemiq-cc0-glb.zip",
       "sha256": "64ca5ab4a92c9da079c5e88ca509391b0a58a24ccf2a1307b16e2f0fc6b23ffc"
+    },
+    {
+      "title": "Universal Animation Library 2 Standard",
+      "author": "Quaternius",
+      "license": "CC0-1.0",
+      "homepage": "https://quaternius.com/packs/universalanimationlibrary2.html",
+      "download": "https://quaternius.itch.io/universal-animation-library-2",
+      "file": "quaternius-universal-animation-library-2-standard.glb",
+      "sha256": "8cee20ab1bc55130092447e810e26df22dd2803eccc54f52137a7d54d7ab88a8"
     }
   ]
 }

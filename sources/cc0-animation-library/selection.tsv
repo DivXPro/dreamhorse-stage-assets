@@ -49,3 +49,45 @@ kinemiq:Punch_hook_right_2	Right Hook	右勾拳	combat
 kinemiq:Strike_zombie_scratch	Zombie Scratch	僵尸抓挠	zombie
 kinemiq:Walk_carrying	Carry and Walk	持物行走	daily
 kinemiq:Walk_zombie_forwards	Zombie Walk	僵尸行走	zombie
+ual2:Chest_Open	Open Chest	打开箱子	daily
+ual2:ClimbUp_1m	Climb Up	攀爬上台	locomotion
+ual2:Consume	Consume	进食	daily
+ual2:Farm_Harvest	Harvest	收割	daily
+ual2:Farm_PlantSeed	Plant Seeds	播种	daily
+ual2:Farm_Watering	Water Crops	浇水	daily
+ual2:Hit_Knockback	Recoil from Hit	受击后退	combat
+ual2:Idle_FoldArms_Loop	Arms Folded	抱臂待机	daily
+ual2:Idle_Lantern_Loop	Hold Lantern	提灯待机	daily
+ual2:Idle_No_Loop	Shake Head	摇头	daily
+ual2:Idle_Rail_Call	Call from Railing	倚栏呼喊	daily
+ual2:Idle_Rail_Loop	Lean on Railing	倚栏待机	daily
+ual2:Idle_Shield_Break	Shield Break	盾牌破裂	combat
+ual2:Idle_Shield_Loop	Shield Idle	持盾待机	combat
+ual2:Idle_TalkingPhone_Loop	Talk on Phone	通话	daily
+ual2:LayToIdle	Rise from Lying	从躺姿起身	daily
+ual2:Melee_Hook	Hook Punch	勾拳	combat
+ual2:Melee_Hook_Rec	Recover from Hook	勾拳收势	combat
+ual2:NinjaJump_Idle_Loop	Airborne Tuck	空中收身	locomotion
+ual2:NinjaJump_Land	Acrobatic Landing	腾跃落地	locomotion
+ual2:NinjaJump_Start	Acrobatic Jump	腾跃起跳	locomotion
+ual2:OverhandThrow	Overhand Throw	过肩投掷	daily
+ual2:Shield_Dash	Shield Dash	持盾冲刺	combat
+ual2:Shield_OneShot	Shield Strike	盾击	combat
+ual2:Slide_Exit	Finish Slide	滑铲起身	locomotion
+ual2:Slide_Loop	Slide	滑铲	locomotion
+ual2:Slide_Start	Start Slide	开始滑铲	locomotion
+ual2:Sword_Block	Sword Block	持剑格挡	combat
+ual2:Sword_Dash	Sword Dash	持剑突进	combat
+ual2:Sword_Heavy_Combo	Heavy Sword Combo	重剑连击	combat
+ual2:Sword_Regular_A	Sword Strike A	挥剑第一式	combat
+ual2:Sword_Regular_A_Rec	Recover from Sword Strike A	第一式收势	combat
+ual2:Sword_Regular_B	Sword Strike B	挥剑第二式	combat
+ual2:Sword_Regular_B_Rec	Recover from Sword Strike B	第二式收势	combat
+ual2:Sword_Regular_C	Sword Strike C	挥剑第三式	combat
+ual2:Sword_Regular_Combo	Sword Combo	挥剑连击	combat
+ual2:TreeChopping_Loop	Chop Tree	砍树	daily
+ual2:Walk_Carry_Loop	Carry and Walk	持物行走	daily
+ual2:Yes	Nod	点头	daily
+ual2:Zombie_Idle_Loop	Zombie Idle	僵尸待机	zombie
+ual2:Zombie_Scratch	Zombie Scratch	僵尸抓挠	zombie
+ual2:Zombie_Walk_Fwd_Loop	Zombie Walk	僵尸行走	zombie

@@ -47,6 +47,9 @@ try {
   await writeFile(bundlePath, bundle.outputFiles[0].contents)
   const { decodeGlb, encodeGlb, gltfSkeleton, readGltfAnimation, writeGltfAnimation, createMapping, retargetAnimation } = createRequire(bundlePath)(bundlePath)
   const original = decodeGlb(dense)
+  const ual2Doc = await io.read(join(sourceDir, 'quaternius-universal-animation-library-2-standard.glb'))
+  for (const accessor of ual2Doc.getRoot().listAccessors()) accessor.setSparse(false)
+  const ual2 = decodeGlb(await io.writeBinary(ual2Doc))
   const target = decodeGlb(await readFile(join(dirname(dirname(webRequire.resolve('@dreamerbird/workbench'))), 'assets/models/Y Bot.glb')))
   const targetSkeleton = gltfSkeleton(target.json)
   const nodes = target.json.nodes.map(({ name, children, translation, rotation, scale, matrix }) => ({
@@ -56,16 +59,19 @@ try {
   const groups = new Map(Object.keys(categories).map(category => [category, []]))
   for (const item of selection) {
     const external = item.source.startsWith('kinemiq:')
-    const name = external ? item.source.slice('kinemiq:'.length) : item.source
-    const source = external ? decodeGlb(await readFile(join(scratch, 'kinemiq/GLB', `${name}.glb`))) : original
+    const isUal2 = item.source.startsWith('ual2:')
+    const name = external ? item.source.slice('kinemiq:'.length) : isUal2 ? item.source.slice('ual2:'.length) : item.source
+    const source = external ? decodeGlb(await readFile(join(scratch, 'kinemiq/GLB', `${name}.glb`))) : isUal2 ? ual2 : original
     const index = external ? 0 : source.json.animations.findIndex(animation => animation.name === name)
     if (index < 0) throw new Error(`Missing source animation: ${item.source}`)
     const sourceSkeleton = gltfSkeleton(source.json)
     const mapping = createMapping(sourceSkeleton, targetSkeleton, 'ue5', 'mixamo')
     const errors = mapping.diagnostics.filter(item => item.severity === 'error')
     if (errors.length) throw new Error(`${item.source}: ${errors.map(item => item.message).join('; ')}`)
+    const clip = readGltfAnimation(source.json, [source.binary], index)
+    const motion = isUal2 ? { ...clip, tracks: clip.tracks.filter(track => track.path !== 'scale') } : clip
     const animation = retargetAnimation(sourceSkeleton, targetSkeleton, mapping.pairs,
-      readGltfAnimation(source.json, [source.binary], index), { sampleRate: 30, alignRestDirections: true })
+      motion, { sampleRate: 30, alignRestDirections: true })
     if (!animation.duration || animation.tracks.length < 20) throw new Error(`Invalid animation: ${item.source}`)
     const clean = { json: { asset: { version: '2.0' }, buffers: [{ byteLength: 0 }], bufferViews: [], accessors: [],
       nodes, scenes: target.json.scenes, scene: target.json.scene }, binary: new Uint8Array() }
